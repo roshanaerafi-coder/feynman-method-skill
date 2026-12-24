@@ -1,0 +1,1 @@
+﻿If a wound looks smaller between visits, we still have to check whether the change is bigger than the camera and rater error, like checking if a coin is actually bent instead of tilted. How would you separate lighting drift from true healing?
